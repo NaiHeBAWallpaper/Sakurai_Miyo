@@ -1,3 +1,5 @@
+![Sakurai Miyo wallpaper preview](assets/loading.jpg)
+
 # Sakurai Miyo
 
 A Blue Archive web wallpaper for Wallpaper Engine.
